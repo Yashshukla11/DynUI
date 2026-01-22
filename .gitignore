@@ -1,0 +1,54 @@
+# Node.js Backend
+driver_backend/node_modules/
+driver_backend/npm-debug.log
+driver_backend/yarn-error.log
+driver_backend/.env
+driver_backend/package-lock.json
+
+# Flutter Frontend
+dynui_app/.dart_tool/
+dynui_app/.flutter-plugins
+dynui_app/.flutter-plugins-dependencies
+dynui_app/.packages
+dynui_app/.pub-cache/
+dynui_app/.pub/
+dynui_app/build/
+dynui_app/pubspec.lock
+
+# iOS
+dynui_app/ios/Pods/
+dynui_app/ios/.symlinks/
+dynui_app/ios/Flutter/Flutter.framework
+dynui_app/ios/Flutter/Flutter.podspec
+dynui_app/ios/.generated/
+
+# Android
+dynui_app/android/.gradle/
+dynui_app/android/captures/
+dynui_app/android/local.properties
+dynui_app/android/.idea/
+dynui_app/android/app/debug/
+dynui_app/android/app/profile/
+dynui_app/android/app/release/
+dynui_app/android/gradle/
+dynui_app/android/gradlew
+dynui_app/android/gradlew.bat
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*~
