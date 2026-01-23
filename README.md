@@ -4,7 +4,7 @@ Server-Driven UI implementation with Flutter frontend and Node.js backend. Modif
 
 ## SDUI vs. CMS
 
-![SDUI vs CMS Comparison](https://asset.cloudinary.com/dybbxzxlz/82fe29053d4165432b3b1a89c50b2ab8)
+![SDUI vs CMS Comparison](https://res.cloudinary.com/dybbxzxlz/image/upload/v1769150445/sdui_jguth1.webp)
 
 ## Quick Start
 
