@@ -2,6 +2,10 @@
 
 Server-Driven UI implementation with Flutter frontend and Node.js backend. Modify UI components via JSON configuration without app redeployment.
 
+## SDUI vs. CMS
+
+![SDUI vs CMS Comparison](https://asset.cloudinary.com/dybbxzxlz/82fe29053d4165432b3b1a89c50b2ab8)
+
 ## Quick Start
 
 ### Backend
